@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Maps</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="search-container">
+        <div class="search-box">
+            <i class="fas fa-bars menu-icon" id="menuIcon"></i>
+            <input type="text" id="searchInput" placeholder="Search on map">
+            <i class="fas fa-search search-icon" id="searchIcon"></i>
+        </div>
+    </div>
+
+    <div id="map"></div>
+
+    <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <h3>Saved Locations</h3>
+            <i class="fas fa-times close-sidebar" id="closeSidebar"></i>
+        </div>
+        <div class="location-list" id="locationList">
+            <div class="empty-state">
+                <i class="fas fa-map-marker-alt"></i>
+                <p>No saved locations yet.<br>Click on the map to add markers!</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="map-controls">
+        <button class="control-button" id="getCurrentLocationBtn" title="Get Current Location">
+            <i class="fas fa-location-crosshairs"></i>
+        </button>
+        <div class="zoom-controls">
+            <button class="control-button" id="zoomInBtn" title="Zoom In">
+                <i class="fas fa-plus"></i>
+            </button>
+            <button class="control-button" id="zoomOutBtn" title="Zoom Out">
+                <i class="fas fa-minus"></i>
+            </button>
+        </div>
+    </div>
+
+    <div class="notification" id="notification"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
